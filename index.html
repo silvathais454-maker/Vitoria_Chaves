@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thais Designer de Sobrancelhas</title>
+
+    <!-- GOOGLE FONT -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family:'Poppins', sans-serif;
+        }
+
+        body{
+            background:#f5efe7;
+            color:#3b2a2a;
+        }
+
+        html{
+            scroll-behavior:smooth;
+        }
+
+        /* MENU */
+
+        header{
+            background:#2b1d1d;
+            padding:20px 8%;
+            position:fixed;
+            width:100%;
+            top:0;
+            z-index:1000;
+            box-shadow:0 4px 15px rgba(0,0,0,0.2);
+            border-bottom: 1px solid rgba(212,175,127,0.3);
+        }
+
+        nav{
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+        }
+
+        .logo img{
+            height:100px;
+            witdth:auto;
+            display:block;
+            object-fit:contain;
+            filter:
+                drop-shadow(0 0 8px rgba(212,175,127,0.5))
+                drop-shadow(0 0 20px rgba(212,175,127,0.25));
+            transition:0.3s;
+        }
+
+        .menu{
+            display:flex;
+            gap:25px;
+            list-style:none;
+        }
+
+        .menu a{
+            color:#d4af7f;
+            text-decoration:none;
+            transition:0.3s;
+            font-size:15px;
+            font-weight:500;
+        }
+
+        .menu a:hover{
+            color:#fff;
+        }
+
+        /* TEXTO TOPO */
+
+        .topo-texto{
+            padding-top:220px;
+            text-align:center;
+            background:#f5efe7;
+        }
+
+        .topo-texto h1{
+            font-size:60px;
+            color:#240707ee;
+            margin-bottom:15px;
+        }
+
+        .topo-texto p{
+            font-size:20px;
+            color:#8b6f6f;
+            margin-bottom:20px;
+        }
+
+        /* BANNER */
+
+        .banner{
+            width:70%;
+            height:420px;
+            margin:0 auto;
+            overflow:hidden;
+            position:relative;
+            border-radius:30px;
+            box-shadow:0 10px 25px rgba(0,0,0,0.12);
+            line-height:0;
+        }
+
+        .slides{
+            display:flex;
+            width:100%;
+            animation:slide 30s infinite;
+        }
+
+        .slides img{
+            width:100%;
+            height:420px;
+            object-fit:cover;
+            object-position:center;
+            filter:brightness(70%);
+        }
+
+        @keyframes slide{
+
+            0%{
+                transform:translateX(0);
+            }
+
+            20%{
+                transform:translateX(0);
+            }
+
+            25%{
+                transform:translateX(-100%);
+            }
+
+            45%{
+                transform:translateX(-100%);
+            }
+
+            50%{
+                transform:translateX(-200%);
+            }
+
+            70%{
+                transform:translateX(-200%);
+            }
+
+            75%{
+                transform:translateX(-300%);
+            }
+            95%{
+                transform:translateX(-300%);
+            }
+            100%{
+                transform:translateX(0);
+            }
+
+        }
+
+        .texto-banner{
+            position:absolute;
+            top:50%;
+            left:50%;
+            transform:translate(-50%, -50%);
+            text-align:center;
+            color:rgb(14, 13, 13);
+            width:90%;
+        }
+
+        .texto-banner h1{
+            font-size:65px;
+            margin-bottom:15px;
+            font-weight:700;
+        }
+
+        .texto-banner p{
+            font-size:20px;
+            letter-spacing:2px;
+        }
+
+        /* SOBRE */
+
+        .sobre{
+            padding:100px 8%;
+            text-align:center;
+        }
+
+        .sobre h2{
+            font-size:40px;
+            color:#6b4b2a;
+            margin-bottom:20px;
+        }
+
+        .sobre p{
+            max-width:800px;
+            margin:auto;
+            line-height:1.9;
+            font-size:18px;
+            color:#666;
+        }
+
+        /* PROCEDIMENTOS */
+
+        .procedimentos{
+            padding:20px 8% 100px;
+            background:white;
+        }
+
+        .procedimentos h2{
+            text-align:center;
+            font-size:40px;
+            color:#6b4b2a;
+            margin-bottom:50px;
+        }
+
+        .cards-procedimentos{
+            display:grid;
+            grid-template-columns:repeat(auto-fit, minmax(250px,1fr));
+            gap:25px;
+        }
+
+        .card{
+            background:#f8f5f2;
+            padding:35px 25px;
+            border-radius:20px;
+            text-align:center;
+            box-shadow:0 5px 15px rgba(0,0,0,0.05);
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:translateY(-8px);
+        }
+
+        .card h3{
+            color:#3b2a2a;
+            margin-bottom:15px;
+            font-size:24px;
+        }
+
+        .card p{
+            color:#666;
+            line-height:1.7;
+            margin-bottom:25px;
+        }
+
+        .card a{
+            display:inline-block;
+            padding:12px 30px;
+            background:linear-gradient(135deg,#c89b5b,#f0d39b);
+            color:#3b2a2a;
+            text-decoration:none;
+            border-radius:40px;
+            font-weight:600;
+            transition:0.3s;
+        }
+
+        .card a:hover{
+            transform:scale(1.05);
+        }
+
+        /* GALERIA */
+
+        .galeria{
+            padding:100px 8%;
+        }
+
+        .galeria h2{
+            text-align:center;
+            font-size:40px;
+            color:#6b4b2a;
+            margin-bottom:40px;
+        }
+
+        .grid{
+            display:grid;
+            grid-template-columns:repeat(auto-fit, minmax(280px,1fr));
+            gap:25px;
+        }
+
+        .item-galeria{
+            text-align:center;
+        }
+
+        .item-galeria img{
+            width:100%;
+            height:350px;
+            object-fit:cover;
+            border-radius:20px;
+            box-shadow:0 5px 15px rgba(0,0,0,0.08);
+            transition:0.4s;
+        }
+
+        .item-galeria img:hover{
+            transform:translateY(-8px);
+        }
+
+        .item-galeria h3{
+            margin-top:15px;
+            color:#3b2a2a;
+            font-size:20px;
+        }
+
+        video{
+            width:100%;
+            height:350px;
+            object-fit:cover;
+            border-radius:20px;
+            background:white;
+            box-shadow:0 5px 15px rgba(0,0,0,0.08);
+        }
+
+        /* CONTATO */
+
+        .contato{
+            background:#3b2a2a;
+            color:white;
+            text-align:center;
+            padding:80px 8%;
+        }
+
+        .contato h2{
+            font-size:38px;
+            color:#d4af7f;
+            margin-bottom:25px;
+        }
+
+        .contato p{
+            margin:12px 0;
+            font-size:18px;
+        }
+
+        .botao{
+            display:inline-block;
+            margin-top:30px;
+            padding:15px 35px;
+            background:#d4af7f;
+            color:#3b2a2a;
+            text-decoration:none;
+            border-radius:40px;
+            font-weight:600;
+            transition:0.3s;
+        }
+
+        .botao:hover{
+            transform:scale(1.05);
+        }
+
+        /* RODAPÉ */
+
+        footer{
+            background:#2b1d1d;
+            color:white;
+            text-align:center;
+            padding:20px;
+            font-size:14px;
+        }
+
+        /* RESPONSIVO */
+
+        @media(max-width:768px){
+
+            nav{
+                flex-direction:column;
+                gap:15px;
+            }
+
+            .menu{
+                flex-direction:column;
+                align-items:center;
+            }
+
+            .banner{
+                height:350px;
+            }
+
+            .slides img{
+                height:350px;
+            }
+
+            .texto-banner h1{
+                font-size:35px;
+            }
+
+            .texto-banner p{
+                font-size:16px;
+            }
+
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- MENU -->
+
+    <header>
+
+        <nav>
+
+            <div class="logo">
+
+                <img src="imagens/logo.png" alt="Logo Vitoria Chaves">+
+
+            </div>
+
+            <ul class="menu">
+
+                <li><a href="#">Início</a></li>
+
+                <li><a href="#sobre">Sobre</a></li>
+
+                <li><a href="#procedimentos">Procedimentos</a></li>
+
+                <li><a href="#galeria">Galeria</a></li>
+
+                <li><a href="#contato">Contato</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- BANNER -->
+    <section class="topo-texto">
+
+            <h1>Designer de Sobrancelhas</h1>
+
+            <p>Proporciono uma experiência de beleza única!</p>
+
+    </section>
+
+    <section class="banner">
+
+        <div class="slides">
+
+            <img src="imagens/foto1.jpg" alt="">
+            <img src="imagens/foto2.jpg" alt="">
+            <img src="imagens/foto3.jpg" alt="">
+            <img src="imagens/foto4.jpg" alt="">
+
+        </div>
+
+    </section>
+
+    <!-- SOBRE -->
+
+    <section class="sobre" id="sobre">
+
+        <h2>Sobre Mim</h2>
+
+        <p>
+            Especialista em design de sobrancelhas e beleza feminina,
+            oferecendo um atendimento sofisticado, delicado e personalizado
+            para valorizar ainda mais sua autoestima.
+        </p>
+
+    </section>
+
+    <!-- PROCEDIMENTOS -->
+
+    <section class="procedimentos" id="procedimentos">
+
+        <h2>Procedimentos</h2>
+
+        <div class="cards-procedimentos">
+
+            <!-- CARD 1 -->
+
+            <div class="card">
+
+                <h3>Design Comum</h3>
+
+                <p>
+                    Design personalizado para valorizar o formato natural das sobrancelhas.
+                </p>
+
+                <a href="https://wa.me/5531998765798?text=Olá,%20quero%20agendar%20Design%20Comum" target="_blank">
+                    Agendar
+                </a>
+
+            </div>
+
+            <!-- CARD 2 -->
+
+            <div class="card">
+
+                <h3>Design com Henna</h3>
+
+                <p>
+                    Preenchimento suave para destacar e definir ainda mais o olhar.
+                </p>
+
+                <a href="https://wa.me/5531998765798?text=Olá,%20quero%20agendar%20Design%20com%20Henna" target="_blank">
+                    Agendar
+                </a>
+
+            </div>
+
+            <!-- CARD 3 -->
+
+            <div class="card">
+
+                <h3>Brow Lamination</h3>
+
+                <p>
+                    Alinhamento dos fios para sobrancelhas modernas, volumosas e elegantes.
+                </p>
+
+                <a href="https://wa.me/5531998765798?text=Olá,%20quero%20agendar%20Brow%20Lamination" target="_blank">
+                    Agendar
+                </a>
+
+            </div>
+
+            <!-- CARD 4 -->
+
+            <div class="card">
+
+                <h3>Lash Lifting</h3>
+
+                <p>
+                    Curvatura natural dos cílios para um olhar mais marcante e sofisticado.
+                </p>
+
+                <a href="https://wa.me/5531998765798?text=Olá,%20quero%20agendar%20Lash%20Lifting" target="_blank">
+                    Agendar
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- GALERIA -->
+
+    <section class="galeria" id="galeria">
+
+        <h2>Meu Trabalho</h2>
+
+        <div class="grid">
+
+            <div class="item-galeria">
+
+                <img src="imagens/foto5.jpg" alt="">
+
+                <h3>Design Comum</h3>
+
+            </div>
+
+            <div class="item-galeria">
+
+                <img src="imagens/foto6.jpg" alt="">
+
+                <h3>Design com Henna</h3>
+
+            </div>
+
+            <div class="item-galeria">
+
+                <img src="imagens/foto7.jpg" alt="">
+
+                <h3>Brow Lamination</h3>
+
+            </div>
+
+            <div class="item-galeria">
+
+                <img src="imagens/foto8.jpg" alt="">
+
+                <h3>Lash Lifting</h3>
+
+            </div>
+
+            <!-- VÍDEO 1 -->
+
+            <video controls>
+                <source src="imagens/video1.mp4" type="video/mp4">
+            </video>
+
+            <!-- VÍDEO 2 -->
+
+            <video controls>
+                <source src="imagens/video2.mp4" type="video/mp4">
+            </video>
+
+            <!-- VÍDEO 3 -->
+
+            <video controls>
+                <source src="imagens/video3.mp4" type="video/mp4">
+            </video>
+
+        </div>
+
+    </section>
+
+    <!-- CONTATO -->
+
+    <section class="contato" id="contato">
+
+        <h2>Agende seu horário</h2>
+
+        <p>📍 Belo Horizonte - MG</p>
+
+        <p>📸 @byvitoriachaves</p>
+
+        <p>📞 (31) 99876-5798</p>
+
+        <a href="https://wa.me/5531998765798" target="_blank" class="botao">
+            Chamar no WhatsApp
+        </a>
+
+    </section>
+
+    <!-- RODAPÉ -->
+
+    <footer>
+
+        © 2026 - Maria Victória Designer de Sobrancelhas
+
+    </footer>
+
+</body>
+
+</html>
